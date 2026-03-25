@@ -24,3 +24,8 @@ let hobbies = ["dibujar", "cocinar", "escuchar música"];
 
 console.log(typeof persona); 
 console.log(typeof hobbies); 
+ 
+/*¿Qué tipo de dato son el objeto y el array?
+Tanto los objetos como los arrays son de tipo "object" en JavaScript, 
+pero tambien hay que tomar en cuenta que los arrays son una 
+estructura especial para listas.*/
